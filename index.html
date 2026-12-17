@@ -13,7 +13,7 @@
   <header>
     <!--LE LOGO DE CARTO DRONE-->
     <div class="logo">
-      <img src="images/logo.png" alt="Logo CartoDrone">
+      <img src="images\logobrief3.webp" alt="Logo CartoDrone">
       <span>CartoDrone</span>
     </div>
 
@@ -38,6 +38,7 @@
       Donnez un accès direct aux trois catégories (cartographie, fosse,
       analyses du sol) et à l'outil de recommandation.
     -->
+    <!-- LE HEROS-->
     <section class="heros" id="accueil">
       <div class="heros-texte">
         <p class="petit-titre">Plateforme pédagogique</p>
@@ -48,14 +49,250 @@
       </div>
 
       <div class="heros-image">
-        <img src="images/champ-vu-du-ciel.jpg" alt="Champ vu du ciel avec un drone">
+        <img src="images\image Accueil.jpeg" alt="Champ vu du ciel avec un drone">
       </div>
   </section>
+  <!--LA TROISIEME SECTION AVEC LES CHIFFRES-->
+  <section class="chiffres">
+    <div>
+      <h2>3 volets</h2>
+      <p>cartographie, fosse, analyse</p>
+    </div>
+    <div>
+      <h2>2 outils</h2>
+      <p>drone et QGIS</p>
+    </div>
+    <div>
+      <h2>1 outil</h2>
+      <p>pour choisir la culture</p>
+    </div>
+  </section>
 
+  <!--POURQUOI CARTODRONE-->
+
+  <section class="presentation">
+    <p class="petit-titre">POURQUOI CARTODRONE</p>
+    <h2>Un site pour lire un sol, de la parcelle à la culture.</h2>
+    <p>
+      CartoDrone est un site pédagogique. Il montre comment cartographier une parcelle,
+      lire une fosse, analyser un sol et choisir la bonne culture.
+    </p>
+
+    <!--LES DEUX CARTES DE PRESENTATION DU PROJET-->
+    <div class="deux-cartes">
+      <article class="carte">
+        <img src="images\CartoDrone – Maquettes web(8) (1).png" alt="Etudiant avec un sac à dos">
+        <h3>Du cours de pédagogie</h3>
+        <p>Une explication simple pour apprendre pas à pas.</p>
+      </article>
+
+      <article class="carte">
+        <img src="images\CartoDrone – Maquettes web(9) (1).png" alt="Agricultrice avec un chapeau">
+        <h3>Qui veut mieux connaître son sol</h3>
+        <p>Comprendre son sol pour mieux cultiver.</p>
+      </article>
+    </div>
+
+    <!-- LES DIFFERENTES ETAPES  -->
+    <div class="etapes">
+      <div>
+        <h3>Cartographier</h3>
+        <p>Dessiner la parcelle vue du ciel.</p>
+        <a href="#cartographie">Découvrir</a>
+      </div>
+      <div>
+        <h3>Lire la fosse</h3>
+        <p>Observer les couches du sol.</p>
+        <a href="#fosse">Découvrir</a>
+      </div>
+      <div>
+        <h3>Analyser le sol</h3>
+        <p>pH, texture, matière organique.</p>
+        <a href="#analyse">Découvrir</a>
+      </div>
+      <div>
+        <h3>Culture</h3>
+        <p>Choisir la bonne culture.</p>
+        <a href="#culture">Découvrir</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION CARTOGRAPHIE -->
+
+  <section class="bloc" id="cartographie">
+
+    <!-- Partie gauche : image et titre -->
+    <div class="bloc-titre">
+      
+      <div>
+        <p class="petit-titre">Cartographie</p>
+        <h2>Nous cartographions la parcelle.</h2>
+      </div>
+      
+    </div>
+      <img src="images\removebg(1).png" alt="Personne qui cartographie avec une tablette">
+    <!-- Partie droite : les cartes -->
+    <div class="cartes-blanches">
+      <article class="carte-blanche">
+        <h3>Plan de la parcelle</h3>
+        <p>Voir la parcelle vue du ciel.</p>
+        <a href="#" class="bouton">Voir le plan</a>
+      </article>
+
+      <article class="carte-blanche">
+        <h3>Relevé par drone</h3>
+        <p>Prendre des photos avec un drone.</p>
+        <a href="#" class="bouton">Voir le relevé</a>
+      </article>
+    </div>
+  </section>
+
+<!-- SECTION FOSSE -->
+
+<section class="bloc bloc-inverse" id="fosse">
+
+    <!-- Les cartes à gauche -->
+    <div class="cartes-blanches">
+      <article class="carte-blanche">
+        <h3>Les horizons</h3>
+        <p>Les couches du sol de haut en bas.</p>
+        <a href="#" class="bouton">En savoir plus</a>
+      </article>
+
+      <article class="carte-blanche">
+        <h3>La couleur du sol</h3>
+        <p>La couleur donne des indices.</p>
+        <a href="#" class="bouton">En savoir plus</a>
+      </article>
+    </div>
+      <img src="images\removebg(2).png" alt="Agriculteur devant une fosse">
+    <div class="bloc-titre">
+      
+      <div>
+        <p class="petit-titre">Fosse pédologique</p>
+        <h2>Nous lisons la fosse.</h2>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION ANALYSES DU SOL -->
+
+    <section class="bloc bloc-analyses" id="analyse">
+
+      <!-- Partie gauche : titre et image -->
+      <div class="bloc-titre">
+        <div>
+          <p class="petit-titre">Analyses du sol</p>
+          <h2>Nous analysons le sol.</h2>
+        </div>
+
+        
+      </div>
+        <img src="images\removebg(3).png"alt="Étudiante qui observe un échantillon de sol">
+       <!-- Partie droite (les cartes) -->
+      <div class="cartes-blanches">
+        <article class="carte-blanche">
+          <p class="petit-titre">Laboratoire</p>
+          <h3>Prélever</h3>
+          <p>Collecter des échantillons représentatifs de la parcelle.</p>
+          <a href="pages/analyses.html" class="bouton">
+            Voir le protocole
+          </a>
+        </article>
+      
+        <article class="carte-blanche">
+          <p class="petit-titre">pH et nutriments</p>
+          <h3>Analyser</h3>
+          <p>Azote, phosphore, potassium et matière organique.</p>
+          <a href="pages/analyses.html" class="bouton">
+            Voir les résultats
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION CULTURE -->
+
+    <section class="appel-culture" id="culture">
+      <h2>Quelle culture pour mon sol ?</h2>
+
+      <p>
+        Choisissez une culture. L'outil indique si elle peut réussir
+        et les quantités à ajouter.
+      </p>
+
+      <a href="pages\recommandation.html" class="bouton">
+        Essayer
+      </a>
+    </section>
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <div class="pied-colonnes">
+
+      <div class="pied-presentation">
+        <h2>CartoDrone</h2>
+        <p>
+          Cartographie par drone, fosse pédologique et analyses du sol :
+          un outil pédagogique pour lire la parcelle.
+        </p>
+      </div>
+
+      <div>
+        <h2>Explorer</h2>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="pages/recommandation.html">Recommandation</a></li>
+          <li><a href="pages/fosse.html">Fosse</a></li>
+          <li><a href="pages/analyses.html">Analyses</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Outils</h2>
+        <ul>
+          <li><a href="pages/recommandation.html">Recommandation</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+          <li><a href="#cartographie">Vidéos</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Newsletter</h2>
+        <form class="newsletter">
+          <label class="texte-cache" for="email-newsletter">
+            Votre adresse e-mail
+          </label>
+          <input
+            type="email"
+            id="email-newsletter"
+            name="email"
+            placeholder="Votre adresse e-mail"
+          >
+          <button type="submit">S'abonner</button>
+        </form>
+
+        <h2>Suivez-nous</h2>
+        <div class="reseaux">
+          <a href="#" aria-label="LinkedIn"><img src="images\logo-linkedin.png"
+             alt="Logo LinkedIn"></a>
+          <a href="#" aria-label="WhatsApp"><img src="images\whatsapp.png"
+             alt="Logo Whatsapp"></a>
+          <a href="#" aria-label="YouTube"><img src="images\youtube.png"
+             alt="Logo youtube"></a>
+          <a href="#" aria-label="Facebook"><img src="images\facebook.png"
+             alt="Logo Facebook"></a>
+          <a href="#" aria-label="TikTok"><img src="images\tic-tac.png"
+             alt="Logo TikTok"></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="pied-bas">
+      <p>CartoDrone · Brief 3 · Décembre 2026 ·</p>
+      <p>TOURE SITAFA</p>
   </footer>
 </body>
 </html>
