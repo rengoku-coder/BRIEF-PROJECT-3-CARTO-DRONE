@@ -1063,7 +1063,44 @@ main {
 
 /* ===== FORMULAIRES ===== */
 
+/* la partie du formulaire */
 
+.champ input,
+.champ select,
+.champ textarea {
+  width: 100%;
+  background-color: var(--beige);
+  border: none;
+  padding: 20px;
+  color: var(--marron-fonce);
+  font-family: "Open Sans", sans-serif;
+  font-size: 14px;
+}
+/* Hauteur des champs */
+
+.champ input,
+.champ select {
+  height: 60px;
+}
+
+/* Texte d'exemple */
+
+.champ input::placeholder,
+.champ textarea::placeholder {
+  color: var(--marron-fonce);
+}
+
+/* Liste déroulante */
+
+.champ select {
+  cursor: pointer;
+}
+
+/* Zone du message */
+
+.champ textarea {
+  height: 190px;
+}
 /* ===== PIED DE PAGE ===== */
 
 footer {
