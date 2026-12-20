@@ -20,7 +20,6 @@
 
 // ===== MENU =====
 
-
 // ===== OUTIL DE RECOMMANDATION (pages/recommandation.html) =====
 
 

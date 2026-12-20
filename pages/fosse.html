@@ -11,7 +11,12 @@
 </head>
 <body>
   <header>
-    <a href="../index.html">CartoDrone</a>
+    <!--LE LOGO DE CARTO DRONE-->
+    <div class="logo">
+      <img src="..\images\logobrief3.webp" alt="Logo CartoDrone">
+      <span>CartoDrone</span>
+    </div>
+
     <nav aria-label="Menu principal">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
@@ -26,7 +31,270 @@
   </header>
 
   <main>
-    <h1>La fosse pédologique</h1>
+    <section class="hero-fosse">
+      <div class="hero-fosse-texte">
+        <p class="petit-titre">Fosse</p>
+
+        <h1>Lire le sol dans<br>la fosse.</h1>
+
+        <p>
+          Ouvrir une fosse, observer les horizons, décrire la structure
+          et la couleur : le sol se lit en couches.
+        </p>
+      </div>
+
+      <div class="hero-fosse-image">
+        <img src="..\images\CartoDrone – Maquettes web(6).png"
+             alt="Profil d'une fosse pédologique avec une règle de mesure">
+      </div>
+    </section>
+
+     <section class="methode-fosse">
+      <p class="petit-titre">La méthode</p>
+      <h2>Six gestes pour réaliser une fosse</h2>
+
+      <div class="gestes-fosse">
+
+        <article class="geste">
+          <span class="point"></span>
+          <h3>Choisir le site</h3>
+          <p>
+            Une parcelle représentative, loin des chemins
+            et des bords de champ.
+          </p>
+        </article>
+
+        <article class="geste">
+          <span class="point"></span>
+          <h3>Creuser</h3>
+          <p>
+            Environ 1 m de large. Adapter la profondeur aux conditions
+            du terrain. Mettre la terre de surface à part.
+          </p>
+        </article>
+
+        <article class="geste">
+          <span class="point"></span>
+          <h3>Préparer<br>la paroi</h3>
+          <p>
+            Garder une face verticale, éclairée et la nettoyer
+            pour mieux observer le profil.
+          </p>
+        </article>
+
+        <article class="geste">
+          <span class="point"></span>
+          <h3>Délimiter<br>les horizons</h3>
+          <p>
+            Tracer les limites et mesurer chaque profondeur
+            au mètre ruban.
+          </p>
+        </article>
+
+        <article class="geste">
+          <span class="point"></span>
+          <h3>Décrire et<br>photographier</h3>
+          <p>
+            Noter couleur, texture, structure et racines.
+            Photographier avec une échelle.
+          </p>
+        </article>
+
+        <article class="geste">
+          <span class="point"></span>
+          <h3>Prélever<br>et reboucher</h3>
+          <p>
+            Prélever par horizon, puis remettre la terre
+            dans l'ordre inverse.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="profil-sol">
+      <p class="petit-titre">Profil</p>
+      <h2>Les horizons du sol</h2>
+      <p>Survolez un horizon pour afficher sa description.</p>
+
+      <div class="profil-contenu">
+        <div class="horizons">
+
+          <button class="horizon horizon-o" type="button"
+                  title="Litière : débris organiques en surface">
+            <strong>O</strong>
+            <span>Litière 0-5 cm</span>
+          </button>
+
+          <button class="horizon horizon-a" type="button"
+                  title="Horizon humifère : sol riche en matière organique">
+            <strong>A</strong>
+            <span>Horizon humifère 5-25 cm</span>
+          </button>
+
+          <button class="horizon horizon-b" type="button"
+                  title="Horizon d'accumulation">
+            <strong>B</strong>
+            <span>Accumulation 25-70 cm</span>
+          </button>
+
+          <button class="horizon horizon-c" type="button"
+                  title="Matériau parental altéré">
+            <strong>C</strong>
+            <span>Roche altérée 70 cm et plus</span>
+          </button>
+
+        </div>
+
+        <div class="tableau-horizons">
+          <table>
+            <thead>
+              <tr>
+                <th>Horizon</th>
+                <th>Profondeur</th>
+                <th>Couleur</th>
+                <th>Texture</th>
+                <th>Structure</th>
+                <th>Racines</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <th>O · Litière</th>
+                <td>0-5 cm</td>
+                <td>Brun très foncé</td>
+                <td>Débris organiques</td>
+                <td>Fragmentée</td>
+                <td>Nombreuses, fines</td>
+              </tr>
+
+              <tr>
+                <th>A · Humifère</th>
+                <td>5-25 cm</td>
+                <td>Brun foncé</td>
+                <td>Limono-sableuse</td>
+                <td>Grumeleuse</td>
+                <td>Nombreuses, fines à moyennes</td>
+              </tr>
+
+              <tr>
+                <th>B · Accumulation</th>
+                <td>25-70 cm</td>
+                <td>Brun-rouge</td>
+                <td>Argilo-limoneuse</td>
+                <td>Polyédrique</td>
+                <td>Peu nombreuses</td>
+              </tr>
+
+              <tr>
+                <th>C · Roche altérée</th>
+                <td>70 cm et plus</td>
+                <td>Beige-jaune</td>
+                <td>Sableuse à graveleuse</td>
+                <td>Massive</td>
+                <td>Très rares</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="description-sol">
+      <h2>Comment décrire</h2>
+
+      <div class="criteres-sol">
+
+        <article>
+          <h3>Profondeur</h3>
+          <p>Limites mesurées au mètre ruban.</p>
+        </article>
+
+        <article>
+          <h3>Nettoyer la paroi</h3>
+          <p>Comparer la couleur à un nuancier, sol humide.</p>
+        </article>
+
+        <article>
+          <h3>Décrire les horizons</h3>
+          <p>Test au toucher : sable, limon, argile.</p>
+        </article>
+
+        <article>
+          <h3>Prélever</h3>
+          <p>Forme des agrégats : grumeleuse, polyédrique…</p>
+        </article>
+
+        <article>
+          <h3>Prélever</h3>
+          <p>Abondance et taille, par horizon.</p>
+        </article>
+
+      </div>
+    </section>
+
+     <section class="media-fosse">
+      <h2>La fosse en images et<br>en vidéo</h2>
+
+      <div class="media-contenu">
+
+        <div class="video-fosse">
+          <video controls>
+            <source src="..\videos\fosse1.mp4" type="video/mp4">
+            Votre navigateur ne peut pas lire cette vidéo.
+          </video>
+        </div>
+
+        <div class="photos-fosse">
+          <img src="..\images\fosse.png"
+               alt="Vue de la fosse pédologique">
+
+          <img src="..\images\fosse2.png"
+               alt="Détail des horizons du sol">
+        </div>
+
+      </div>
+    </section>
+
+     <section class="ressources-fosse">
+      <p class="petit-titre">Pour aller plus loin</p>
+      <h2>Ressources fiables</h2>
+
+      <div class="liste-ressources">
+
+        <article>
+          <h3>
+            <a href="https://www.fao.org/4/a0541e/a0541e.pdf"
+               target="_blank" rel="noopener">
+              FAO · Guidelines for Soil Description (4e éd., 2006) →
+            </a>
+          </h3>
+
+          <p>
+            Guide pour observer et décrire les horizons du sol.
+          </p>
+        </article>
+
+        <article>
+          <h3>
+            <a href="https://www.afes.fr/"
+               target="_blank" rel="noopener">
+              AFES · Référentiel pédologique →
+            </a>
+          </h3>
+
+          <p>
+            La référence française pour la description
+            et la classification des sols.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+  
 
     <!-- TODO :
       Expliquez comment réaliser une fosse pédologique et décrivez les horizons
@@ -37,7 +305,70 @@
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+   <div class="pied-colonnes">
+
+      <div class="pied-presentation">
+        <h2>CartoDrone</h2>
+        <p>
+          Cartographie par drone, fosse pédologique et analyses du sol :
+          un outil pédagogique pour lire la parcelle.
+        </p>
+      </div>
+
+      <div>
+        <h2>Explorer</h2>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="pages/recommandation.html">Recommandation</a></li>
+          <li><a href="pages/fosse.html">Fosse</a></li>
+          <li><a href="pages/analyses.html">Analyses</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Outils</h2>
+        <ul>
+          <li><a href="pages/recommandation.html">Recommandation</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+          <li><a href="#cartographie">Vidéos</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Newsletter</h2>
+        <form class="newsletter">
+          <label class="texte-cache" for="email-newsletter">
+            Votre adresse e-mail
+          </label>
+          <input
+            type="email"
+            id="email-newsletter"
+            name="email"
+            placeholder="Votre adresse e-mail"
+          >
+          <button type="submit">S'abonner</button>
+        </form>
+
+        <h2>Suivez-nous</h2>
+        <div class="reseaux">
+          <a href="#" aria-label="LinkedIn"><img src="..\images\logo-linkedin.png"
+             alt="Logo LinkedIn"></a>
+          <a href="#" aria-label="WhatsApp"><img src="..\images\whatsapp.png"
+             alt="Logo Whatsapp"></a>
+          <a href="#" aria-label="YouTube"><img src="..\images\youtube.png"
+             alt="Logo youtube"></a>
+          <a href="#" aria-label="Facebook"><img src="..\images\facebook.png"
+             alt="Logo Facebook"></a>
+          <a href="#" aria-label="TikTok"><img src="..\images\tic-tac.png"
+             alt="Logo TikTok"></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="pied-bas">
+      <p>CartoDrone · Brief 3 · Décembre 2026 ·</p>
+      <p>TOURE SITAFA</p>
   </footer>
 </body>
 </html>

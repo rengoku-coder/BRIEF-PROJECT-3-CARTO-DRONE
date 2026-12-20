@@ -386,6 +386,634 @@ main {
   min-width: 130px;
 }
 
+.hero-cartographie {
+  background-color: var(--marron);
+  display: flex;
+  align-items: stretch;
+  min-height: 520px;
+}
+
+.hero-cartographie-texte {
+  width: 38%;
+  padding: 70px 4%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  color: var(--blanc);
+}
+
+.hero-cartographie-texte .petit-titre {
+  color: var(--or);
+  margin-bottom: 25px;
+}
+
+.hero-cartographie h1 {
+  color: var(--blanc);
+  font-size: 60px;
+  margin-bottom: 30px;
+}
+
+.hero-cartographie-texte > p:last-child {
+  font-size: 15px;
+  max-width: 350px;
+}
+
+.hero-cartographie-image {
+  width: 62%;
+  overflow: hidden;
+}
+
+.hero-cartographie-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.methode,
+.collecte,
+.carte-obtenue,
+.capsule-video,
+.ressources {
+  padding: 45px 5%;
+}
+
+.methode h2,
+.collecte h2,
+.carte-obtenue h2,
+.capsule-video h2,
+.ressources h2 {
+  font-size: 42px;
+  margin: 15px 0 25px;
+}
+
+.methode {
+  background-color: var(--creme);
+}
+
+.etapes-cartographie {
+  display: flex;
+  gap: 30px;
+}
+
+.etapes-cartographie article {
+  flex: 1;
+}
+
+.etapes-cartographie h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.etapes-cartographie p {
+  color: var(--marron);
+  font-size: 14px;
+}
+
+.collecte {
+  background-color: #F5E5CF;
+  border-top: 1px solid var(--marron);
+  border-bottom: 1px solid var(--marron);
+}
+
+.collecte-contenu {
+  display: flex;
+  align-items: center;
+  gap: 5%;
+}
+
+.collecte-contenu > img {
+  width: 47%;
+  height: 340px;
+  object-fit: cover;
+}
+
+.parametres {
+  width: 48%;
+}
+
+.parametres table {
+  width: 100%;
+  background-color: var(--blanc);
+  border-collapse: collapse;
+}
+
+.parametres th,
+.parametres td {
+  padding: 18px 12px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.parametres p {
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+.hero-fosse {
+  display: flex;
+  align-items: stretch;
+  background-color: var(--marron);
+  min-height: 450px;
+}
+
+.hero-fosse-texte {
+  width: 50%;
+  padding: 40px 5%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.hero-fosse-texte .petit-titre {
+  color: var(--or);
+  margin-bottom: 20px;
+}
+
+.hero-fosse-texte h1 {
+  color: var(--blanc);
+  font-size: 56px;
+  margin-bottom: 25px;
+}
+
+.hero-fosse-texte p:last-child {
+  color: var(--blanc);
+  font-size: 15px;
+  max-width: 370px;
+}
+
+.hero-fosse-image {
+  width: 50%;
+  overflow: hidden;
+  position: relative;
+}
+
+.hero-fosse-image img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* ===== CARTE ET ZONES ===== */
+
+.carte-obtenue {
+  background-color: var(--creme);
+}
+
+.carte-zones {
+  display: flex;
+  align-items: center;
+  gap: 5%;
+}
+
+.carte-zones > img {
+  width: 48%;
+  height: 360px;
+  object-fit: cover;
+}
+
+.liste-zones {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 47%;
+}
+
+.zone {
+  background-color: var(--beige);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-height: 65px;
+  padding-right: 20px;
+}
+
+.couleur-zone {
+  width: 35px;
+  align-self: stretch;
+}
+
+.zone-a {
+  background-color: var(--vert);
+}
+
+.zone-b {
+  background-color: var(--gris);
+}
+
+.zone-c {
+  background-color: var(--or);
+}
+
+.zone-d {
+  background-color: #668A42;
+}
+
+.zone p {
+  color: var(--marron);
+  font-family: "League Spartan", Arial, sans-serif;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.zone strong {
+  color: var(--vert);
+  font-size: 24px;
+}
+
+/* ===== CAPSULE VIDÉO ===== */
+
+.capsule-video {
+  background-color: var(--beige);
+}
+
+.video-contenu {
+  display: flex;
+  gap: 5%;
+  align-items: flex-start;
+}
+
+.video-contenu > div:first-child {
+  width: 63%;
+}
+
+.video-contenu video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: var(--marron);
+}
+
+.video-contenu p {
+  margin-top: 15px;
+}
+
+.video-contenu a {
+  color: var(--marron-fonce);
+  font-weight: bold;
+}
+
+.video-texte {
+  width: 32%;
+}
+
+.video-texte h3 {
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.video-texte ul {
+  list-style: none;
+  font-weight: bold;
+}
+
+/* ===== RESSOURCES ===== */
+
+.ressources {
+  background-color: var(--creme);
+}
+
+.liste-ressources {
+  display: flex;
+  gap: 30px;
+}
+
+.liste-ressources article {
+  flex: 1;
+}
+
+.liste-ressources h3 {
+  font-size: 20px;
+}
+
+.liste-ressources a {
+  color: var(--vert);
+  text-decoration: underline;
+}
+
+.liste-ressources p {
+  color: var(--gris);
+  margin-top: 25px;
+}
+/* ===== RESSOURCES ===== */
+
+.ressources {
+  background-color: var(--creme);
+}
+
+.liste-ressources {
+  display: flex;
+  gap: 30px;
+}
+
+.liste-ressources article {
+  flex: 1;
+}
+
+.liste-ressources h3 {
+  font-size: 20px;
+}
+
+.liste-ressources a {
+  color: var(--vert);
+  text-decoration: underline;
+}
+
+.liste-ressources p {
+  color: var(--gris);
+  margin-top: 25px;
+}
+
+.methode-fosse {
+  background-color: #D6D6D6;
+  padding: 70px 5%;
+}
+
+.methode-fosse h2 {
+  color: var(--marron);
+  font-size: 42px;
+  margin: 20px 0 100px;
+}
+
+.gestes-fosse {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  position: relative;
+}
+
+.gestes-fosse::before {
+  content: "";
+  position: absolute;
+  top: 15px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #B69B7F;
+}
+
+.geste {
+  flex: 1;
+  position: relative;
+}
+
+.geste .point {
+  display: block;
+  position: relative;
+  background-color: var(--vert);
+  width: 36px;
+  height: 30px;
+  border-radius: 50%;
+  margin: 0 auto 16px;
+}
+
+.geste h3 {
+  color: var(--marron);
+  font-size: 22px;
+  min-height: 55px;
+  margin-bottom: 18px;
+}
+
+.geste p {
+  color: var(--marron-fonce);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+
+.profil-sol {
+  background-color: var(--or);
+  padding: 35px 6% 70px;
+}
+
+.profil-sol h2 {
+  color: var(--marron);
+  font-size: 30px;
+  margin-top: 15px;
+}
+
+.profil-sol > p:not(.petit-titre) {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Boutons à gauche et tableau à droite */
+
+.profil-contenu {
+  display: flex;
+  align-items: flex-start;
+  gap: 2%;
+  margin-top: 40px;
+}
+
+.horizons {
+  width: 29%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.horizon {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 15px;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  min-height: 60px;
+  font-family: "Open Sans", Arial, sans-serif;
+}
+
+.horizon strong {
+  font-family: "League Spartan", Arial, sans-serif;
+  font-size: 32px;
+  min-width: 40px;
+}
+
+.horizon span {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.horizon-o {
+  background-color: var(--marron-fonce);
+  color: var(--blanc);
+}
+
+.horizon-a {
+  background-color: var(--marron);
+  color: var(--blanc);
+}
+
+.horizon-b {
+  background-color: var(--vert);
+  color: var(--blanc);
+}
+
+.horizon-c {
+  background-color: var(--beige);
+  color: var(--marron-fonce);
+}
+
+.horizon:hover,
+.horizon:focus-visible {
+  outline: 3px solid var(--marron-fonce);
+  outline-offset: 3px;
+}
+
+.tableau-horizons {
+  width: 69%;
+  overflow-x: auto;
+}
+
+.tableau-horizons table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--creme);
+}
+
+.tableau-horizons thead {
+  background-color: var(--marron);
+  color: var(--blanc);
+}
+
+.tableau-horizons th,
+.tableau-horizons td {
+  padding: 16px 10px;
+  font-size: 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--beige-fonce);
+}
+
+.tableau-horizons tbody th {
+  color: var(--marron-fonce);
+}
+
+.tableau-horizons tbody tr:hover {
+  background-color: var(--beige);
+}
+
+.description-sol {
+  background-color: var(--beige);
+  padding: 55px 5% 80px;
+}
+
+.description-sol h2 {
+  color: var(--vert);
+  font-size: 30px;
+  text-transform: uppercase;
+  margin-bottom: 45px;
+}
+
+.criteres-sol {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.criteres-sol article {
+  flex: 1;
+}
+
+.criteres-sol h3 {
+  color: var(--marron-fonce);
+  font-size: 22px;
+  margin-bottom: 22px;
+}
+
+.criteres-sol p {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.media-fosse {
+  background-color: var(--beige);
+  padding: 40px 5%;
+}
+
+.media-fosse h2 {
+  color: var(--marron);
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.media-contenu {
+  display: flex;
+  align-items: stretch;
+  gap: 3%;
+}
+
+.video-fosse {
+  width: 63%;
+  background-color: var(--marron);
+}
+
+.video-fosse video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  
+  
+  object-fit: contain;
+  background-color: var(--marron);
+}
+
+.photos-fosse {
+  width: 34%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.photos-fosse img {
+  width: 100%;
+  height: 50%;
+  min-height: 120px;
+  object-fit: cover;
+  background-color: #D6D6D6;
+}
+
+.ressources-fosse {
+  background-color: var(--creme);
+  padding: 40px 5% 65px;
+}
+
+.ressources-fosse h2 {
+  color: var(--marron);
+  font-size: 36px;
+  margin: 22px 0;
+}
+
+.ressources-fosse .liste-ressources {
+  display: flex;
+  gap: 40px;
+}
+
+.ressources-fosse article {
+  flex: 1;
+}
+
+.ressources-fosse h3 {
+  font-size: 19px;
+}
+
+.ressources-fosse a {
+  color: var(--vert);
+  text-decoration: underline;
+}
+
+.ressources-fosse p:not(.petit-titre) {
+  color: var(--gris);
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 25px;
+}
+
+
+
 /* ===== FORMULAIRES ===== */
 
 
@@ -481,6 +1109,39 @@ footer a:hover {
   position: absolute;
   width: 1px;
 }
+/* Le titre et les cartes commencent décalés et transparents */
+#cartographie .bloc-titre > div,
+#analyse .bloc-titre > div,
+#fosse .bloc-titre > div,
+#cartographie .cartes-blanches,
+#analyse .cartes-blanches,
+#fosse .cartes-blanches {
+  opacity: 0;
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
 
+/* Le titre et les cartes arrivent des côtés */
+#cartographie .bloc-titre > div,
+#analyse .bloc-titre > div,
+#fosse .cartes-blanches {
+  transform: translateX(-80px);
+}
+
+#cartographie .cartes-blanches,
+#analyse .cartes-blanches,
+#fosse .bloc-titre > div {
+  transform: translateX(80px);
+}
+
+/* Au survol, les éléments rejoignent leur place */
+#cartographie:hover .bloc-titre > div,
+#analyse:hover .bloc-titre > div,
+#fosse:hover .cartes-blanches,
+#cartographie:hover .cartes-blanches,
+#analyse:hover .cartes-blanches,
+#fosse:hover .bloc-titre > div {
+  opacity: 1;
+  transform: translateX(0);
+}
 
 /* ===== RESPONSIVE ===== */

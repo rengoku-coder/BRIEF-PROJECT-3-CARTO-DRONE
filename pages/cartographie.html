@@ -11,7 +11,14 @@
 </head>
 <body>
   <header>
-    <a href="../index.html">CartoDrone</a>
+
+    <!--LE LOGO DE CARTO DRONE-->
+    <div class="logo">
+      <img src="..\images\logobrief3.webp" alt="Logo CartoDrone">
+      <span>CartoDrone</span>
+    </div>
+
+    
     <nav aria-label="Menu principal">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
@@ -26,8 +33,214 @@
   </header>
 
   <main>
-    <h1>Cartographie de la parcelle par drone</h1>
 
+   <section class="hero-cartographie">
+      <div class="hero-cartographie-texte">
+        <p class="petit-titre">Cartographie</p>
+        <h1>Cartographie<br>par drone</h1>
+        <p>
+          Du plan de vol à l'orthophoto : relever la parcelle avec un GPS
+          et un drone, puis la mesurer.
+        </p>
+      </div>
+
+      <div class="hero-cartographie-image">
+        <img src="..\images\CartoDrone – Maquettes web(10).png"
+             alt="Parcelle agricole photographiée depuis un drone">
+      </div>
+    </section>
+
+    <!-- LES QUATRE ÉTAPES -->
+    <section class="methode">
+      <p class="petit-titre">La méthode</p>
+      <h2>Quatre étapes, un seul plan de vol.</h2>
+
+      <div class="etapes-cartographie">
+        <article>
+          <h3>Planifier</h3>
+          <p>
+            Définir la zone, l'altitude de vol, le recouvrement des images
+            et vérifier les règles de vol.
+          </p>
+        </article>
+
+        <article>
+          <h3>Collecter</h3>
+          <p>
+            Poser des points de contrôle relevés au GPS, puis faire voler
+            le drone selon le plan de vol.
+          </p>
+        </article>
+
+        <article>
+          <h3>Traiter</h3>
+          <p>
+            Assembler les photos en orthophoto, corriger avec les points GPS
+            et calculer les surfaces.
+          </p>
+        </article>
+
+        <article>
+          <h3>Obtenir la carte</h3>
+          <p>
+            Exporter l'orthophoto géoréférencée, tracer les zones et mesurer
+            la surface de la parcelle.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PRÉPARATION ET COLLECTE -->
+    <section class="collecte">
+      <p class="petit-titre">Sur le terrain</p>
+      <h2>Planifier et collecter</h2>
+
+      <div class="collecte-contenu">
+        <img src="../images/mission-drone.jpg"
+             alt="Pilote préparant une mission de drone dans un champ">
+
+        <div class="parametres">
+          <table>
+            <thead>
+              <tr>
+                <th>Paramètre</th>
+                <th>Valeur</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Altitude de vol</td>
+                <td>80 m</td>
+              </tr>
+              <tr>
+                <td>Recouvrement</td>
+                <td>80 % × 70 %</td>
+              </tr>
+              <tr>
+                <td>Points de contrôle</td>
+                <td>4 balises GPS</td>
+              </tr>
+              <tr>
+                <td>Durée du vol</td>
+                <td>Environ 25 min</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p>Valeurs d'exemple à remplacer par celles de votre mission.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARTE OBTENUE -->
+    <section class="carte-obtenue">
+      <p class="petit-titre">La carte obtenue</p>
+      <h2>La parcelle en plusieurs zones</h2>
+
+      <div class="carte-zones">
+        <img src="../images/carte-parcelle.jpg"
+             alt="Carte aérienne de la parcelle divisée en quatre zones">
+
+        <div class="liste-zones">
+          <div class="zone">
+            <span class="couleur-zone zone-a"></span>
+            <p>Zone A</p>
+            <strong>0,70 ha</strong>
+          </div>
+
+          <div class="zone">
+            <span class="couleur-zone zone-b"></span>
+            <p>Zone B</p>
+            <strong>0,65 ha</strong>
+          </div>
+
+          <div class="zone">
+            <span class="couleur-zone zone-c"></span>
+            <p>Zone C</p>
+            <strong>0,70 ha</strong>
+          </div>
+
+          <div class="zone">
+            <span class="couleur-zone zone-d"></span>
+            <p>Zone D</p>
+            <strong>0,45 ha</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDÉO -->
+    <section class="capsule-video">
+      <h2>La capsule vidéo</h2>
+
+      <div class="video-contenu">
+        <div>
+          <video controls>
+            <source src="../videos/cartographie.mp4" type="video/mp4">
+            Votre navigateur ne peut pas lire cette vidéo.
+          </video>
+
+          <p>
+            <a href="https://opendronemap.org/"
+               target="_blank"
+               rel="noopener">
+              Ressource : tutoriel de planification de vol →
+            </a>
+          </p>
+        </div>
+
+        <div class="video-texte">
+          <h3>Ce que vous verrez</h3>
+          <ul>
+            <li>Le plan de vol sur la tablette</li>
+            <li>La pose des points GPS</li>
+            <li>Le décollage et la prise d'images</li>
+            <li>Le traitement et la carte finale</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESSOURCES -->
+    <section class="ressources">
+      <p class="petit-titre">Pour aller plus loin</p>
+      <h2>Ressources fiables</h2>
+
+      <div class="liste-ressources">
+        <article>
+          <h3>
+            <a href="https://opendronemap.org/"
+               target="_blank"
+               rel="noopener">
+              OpenDroneMap · Planifier un vol →
+            </a>
+          </h3>
+          <p>Recouvrement des images pour une carte 2D.</p>
+        </article>
+
+        <article>
+          <h3>
+            <a href="https://www.usgs.gov/"
+               target="_blank"
+               rel="noopener">
+              USGS · Photogrammétrie agricole →
+            </a>
+          </h3>
+          <p>Points de contrôle, orthophotos et modèles de surface.</p>
+        </article>
+
+        <article>
+          <h3>
+            <a href="https://www.ecologie.gouv.fr/"
+               target="_blank"
+               rel="noopener">
+              DGAC · Règles de vol drone →
+            </a>
+          </h3>
+          <p>Ce qu'il faut vérifier avant de faire voler un drone.</p>
+        </article>
+      </div>
+    </section>
     <!-- TODO :
       Expliquez comment la parcelle a été cartographiée avec un drone et un GPS :
       planification de la mission, collecte, traitement, carte obtenue et surface.
@@ -37,7 +250,70 @@
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <div class="pied-colonnes">
+
+      <div class="pied-presentation">
+        <h2>CartoDrone</h2>
+        <p>
+          Cartographie par drone, fosse pédologique et analyses du sol :
+          un outil pédagogique pour lire la parcelle.
+        </p>
+      </div>
+
+      <div>
+        <h2>Explorer</h2>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="pages/recommandation.html">Recommandation</a></li>
+          <li><a href="pages/fosse.html">Fosse</a></li>
+          <li><a href="pages/analyses.html">Analyses</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Outils</h2>
+        <ul>
+          <li><a href="pages/recommandation.html">Recommandation</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+          <li><a href="#cartographie">Vidéos</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Newsletter</h2>
+        <form class="newsletter">
+          <label class="texte-cache" for="email-newsletter">
+            Votre adresse e-mail
+          </label>
+          <input
+            type="email"
+            id="email-newsletter"
+            name="email"
+            placeholder="Votre adresse e-mail"
+          >
+          <button type="submit">S'abonner</button>
+        </form>
+
+        <h2>Suivez-nous</h2>
+        <div class="reseaux">
+          <a href="#" aria-label="LinkedIn"><img src="..\images\logo-linkedin.png"
+             alt="Logo LinkedIn"></a>
+          <a href="#" aria-label="WhatsApp"><img src="..\images\whatsapp.png"
+             alt="Logo Whatsapp"></a>
+          <a href="#" aria-label="YouTube"><img src="..\images\youtube.png"
+             alt="Logo youtube"></a>
+          <a href="#" aria-label="Facebook"><img src="..\images\facebook.png"
+             alt="Logo Facebook"></a>
+          <a href="#" aria-label="TikTok"><img src="..\images\tic-tac.png"
+             alt="Logo TikTok"></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="pied-bas">
+      <p>CartoDrone · Brief 3 · Décembre 2026 ·</p>
+      <p>TOURE SITAFA</p>
   </footer>
 </body>
 </html>
