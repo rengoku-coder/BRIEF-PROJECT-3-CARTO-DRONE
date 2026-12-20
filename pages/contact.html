@@ -11,7 +11,11 @@
 </head>
 <body>
   <header>
-    <a href="../index.html">CartoDrone</a>
+     <!--LE LOGO DE CARTO DRONE-->
+    <div class="logo">
+      <img src="..\images\logobrief3.webp" alt="Logo CartoDrone">
+      <span>CartoDrone</span>
+    </div>
     <nav aria-label="Menu principal">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
@@ -37,7 +41,70 @@
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <div class="pied-colonnes">
+
+      <div class="pied-presentation">
+        <h2>CartoDrone</h2>
+        <p>
+          Cartographie par drone, fosse pédologique et analyses du sol :
+          un outil pédagogique pour lire la parcelle.
+        </p>
+      </div>
+
+      <div>
+        <h2>Explorer</h2>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="pages/recommandation.html">Recommandation</a></li>
+          <li><a href="pages/fosse.html">Fosse</a></li>
+          <li><a href="pages/analyses.html">Analyses</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Outils</h2>
+        <ul>
+          <li><a href="pages/recommandation.html">Recommandation</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+          <li><a href="#cartographie">Vidéos</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Newsletter</h2>
+        <form class="newsletter">
+          <label class="texte-cache" for="email-newsletter">
+            Votre adresse e-mail
+          </label>
+          <input
+            type="email"
+            id="email-newsletter"
+            name="email"
+            placeholder="Votre adresse e-mail"
+          >
+          <button type="submit">S'abonner</button>
+        </form>
+
+        <h2>Suivez-nous</h2>
+        <div class="reseaux">
+          <a href="#" aria-label="LinkedIn"><img src="..\images\logo-linkedin.png"
+             alt="Logo LinkedIn"></a>
+          <a href="#" aria-label="WhatsApp"><img src="..\images\whatsapp.png"
+             alt="Logo Whatsapp"></a>
+          <a href="#" aria-label="YouTube"><img src="..\images\youtube.png"
+             alt="Logo youtube"></a>
+          <a href="#" aria-label="Facebook"><img src="..\images\facebook.png"
+             alt="Logo Facebook"></a>
+          <a href="#" aria-label="TikTok"><img src="..\images\tic-tac.png"
+             alt="Logo TikTok"></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="pied-bas">
+      <p>CartoDrone · Brief 3 · Décembre 2026 ·</p>
+      <p>TOURE SITAFA</p>
   </footer>
 </body>
 </html>

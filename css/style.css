@@ -1012,6 +1012,53 @@ main {
   margin-top: 25px;
 }
 
+.hero-analyses {
+  display: flex;
+  background-color: var(--marron);
+  min-height: 500px;
+}
+
+.hero-analyses-texte {
+  width: 50%;
+  padding: 45px 5%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  color: var(--blanc);
+}
+
+.hero-analyses-texte .petit-titre {
+  color: var(--or);
+  margin-bottom: 25px;
+}
+
+.hero-analyses-texte h1 {
+  color: var(--blanc);
+  font-size: 60px;
+  line-height: 1;
+  margin-bottom: 30px;
+}
+
+.hero-analyses-texte p:last-child {
+  max-width: 380px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.hero-analyses-image {
+  width: 50%;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-analyses-image img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 
 
 /* ===== FORMULAIRES ===== */
