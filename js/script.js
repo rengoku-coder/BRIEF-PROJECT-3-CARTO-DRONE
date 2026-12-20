@@ -24,3 +24,30 @@
 
 
 // ===== FORMULAIRE DE CONTACT (pages/contact.html) =====
+
+const formulaire = document.getElementById("formulaire-contact");
+
+if (formulaire) {
+
+  formulaire.addEventListener("submit", function (event) {
+
+    event.preventDefault();
+
+    const nom = document.getElementById("nom").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+    const resultat = document.getElementById("message-formulaire");
+
+    // Vérifier les champs obligatoires
+    if (nom === "" || email === "" || message === "") {
+      resultat.textContent = "Veuillez remplir tous les champs obligatoires.";
+      resultat.style.color = "red";
+    } else {
+      resultat.textContent = "Merci " + nom + " ! Votre formulaire est complet.";
+      resultat.style.color = "green";
+    }
+
+  });
+
+}
