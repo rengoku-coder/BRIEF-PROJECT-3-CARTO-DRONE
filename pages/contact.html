@@ -55,7 +55,7 @@
 
       </div>
 
-    <!-- LA PARTIE DROITE : LE FORMULAIRE -->
+      <!-- LA PARTIE DROITE : LE FORMULAIRE -->
 
       <div class="contact-droite">
 
@@ -87,6 +87,65 @@
 
           </div>
 
+              <!-- PROFIL ET SUJET -->
+
+          <div class="ligne-formulaire">
+
+            <div class="champ">
+              <label for="profil">Vous êtes</label>
+
+              <select id="profil" name="profil">
+                <option value="etudiant">Étudiant</option>
+                <option value="agriculteur">Agriculteur</option>
+                <option value="enseignant">Enseignant</option>
+                <option value="autre">Autre</option>
+              </select>
+            </div>
+
+            <div class="champ">
+              <label for="sujet">Sujet</label>
+
+              <select id="sujet" name="sujet">
+                <option value="recommandation">Recommandation</option>
+                <option value="visite">Visite de la parcelle</option>
+                <option value="cartographie">Cartographie</option>
+                <option value="fosse">Fosse pédologique</option>
+                <option value="analyses">Analyse du sol</option>
+                <option value="autre">Autre</option>
+              </select>
+            </div>
+
+          </div>
+
+          <!-- MESSAGE A AFFICHER -->
+
+          <div class="champ champ-message">
+            <label for="message">Message</label>
+
+            <textarea id="message"
+                      name="message"
+                      rows="7"
+                      placeholder="Écrivez votre message..."
+                      required></textarea>
+          </div>
+
+         
+
+          <button type="submit" class="bouton bouton-envoi">
+            Envoyer le message
+          </button>
+
+          <p class="note-contact">
+            Champs obligatoires : nom, email, message.
+          </p>
+
+          <p id="message-formulaire" aria-live="polite"></p>
+
+        </form>
+
+      </div>
+
+    </section>
     <!-- TODO :
       Formulaire de contact amélioré : en plus du nom, de l'e-mail et du message,
       ajoutez des champs utiles aux visiteurs (profil, objet de la demande,
