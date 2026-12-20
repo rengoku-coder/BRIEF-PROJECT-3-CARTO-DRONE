@@ -30,7 +30,62 @@
   </header>
 
   <main>
-    <h1>Contact</h1>
+     
+    <section class="contact-page">
+
+      <!-- LA PARTIE GAUCHE : AVEC LE TEXTE ET L'IMAGE -->
+
+      <div class="contact-gauche">
+
+        <div class="contact-texte">
+          <p class="petit-titre">À propos</p>
+
+          <h1>Une question<br>sur la parcelle ?</h1>
+
+          <p>
+            Écrivez-nous pour une visite, une demande
+            d’analyse ou un retour sur l’outil.
+          </p>
+        </div>
+
+        <div class="contact-image">
+          <img src="..\images\CartoDrone – Maquettes web(5).png"
+               alt="Drone au-dessus d’une parcelle au coucher du soleil">
+        </div>
+
+      </div>
+
+    <!-- LA PARTIE DROITE : LE FORMULAIRE -->
+
+      <div class="contact-droite">
+
+        <form id="formulaire-contact" class="formulaire-contact">
+
+          <!-- NOM ET EMAIL -->
+
+          <div class="ligne-formulaire">
+
+            <div class="champ">
+              <label for="nom">Nom et prénoms</label>
+
+              <input type="text"
+                     id="nom"
+                     name="nom"
+                     placeholder="Votre nom"
+                     required>
+            </div>
+
+            <div class="champ">
+              <label for="email">Email</label>
+
+              <input type="email"
+                     id="email"
+                     name="email"
+                     placeholder="vous@exemple.com"
+                     required>
+            </div>
+
+          </div>
 
     <!-- TODO :
       Formulaire de contact amélioré : en plus du nom, de l'e-mail et du message,
