@@ -11,7 +11,11 @@
 </head>
 <body>
   <header>
-    <a href="../index.html">CartoDrone</a>
+     <!--LE LOGO DE CARTO DRONE-->
+    <div class="logo">
+      <img src="..\images\logobrief3.webp" alt="Logo CartoDrone">
+      <span>CartoDrone</span>
+    </div>
     <nav aria-label="Menu principal">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
@@ -26,8 +30,366 @@
   </header>
 
   <main>
-    <h1>Analyses du sol</h1>
+    <!--  LE GRAND BANDEAU -->
 
+    <section class="hero-analyses">
+
+      <div class="hero-analyses-texte">
+        <p class="petit-titre">Analyses</p>
+
+        <h1>Ce que dit<br>l’échantillon.</h1>
+
+        <p>
+          Les analyses physico-chimiques mesurent l’acidité,
+          la matière organique et les éléments nutritifs du sol.
+        </p>
+      </div>
+
+      <div class="hero-analyses-image">
+        <img src="../images/analyse-sol.jpg"
+             alt="Échantillons de sol étudiés dans un laboratoire">
+      </div>
+
+    </section>
+
+    <!-- LA MÉTHODE -->
+
+    <section class="methode-analyses">
+
+      <p class="petit-titre">La méthode</p>
+
+      <h2>Cinq mesures, cinq méthodes</h2>
+
+      <p>
+        Un échantillon est prélevé dans chaque horizon, séché à l’air,
+        puis tamisé à 2 mm avant d’être analysé.
+      </p>
+
+      <div class="tableau-methodes">
+
+        <table>
+          <thead>
+            <tr>
+              <th>Paramètre</th>
+              <th>Ce qu’il indique</th>
+              <th>Méthode</th>
+              <th>Unité</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <th>pH eau</th>
+              <td>Acidité du sol</td>
+              <td>pH-mètre, sol et eau (1 : 2,5)</td>
+              <td>—</td>
+            </tr>
+
+            <tr>
+              <th>Matière organique</th>
+              <td>Réserve d’humus</td>
+              <td>Oxydation au bichromate (Walkley-Black)</td>
+              <td>%</td>
+            </tr>
+
+            <tr>
+              <th>Azote total</th>
+              <td>Réserve d’azote</td>
+              <td>Méthode Kjeldahl</td>
+              <td>%</td>
+            </tr>
+
+            <tr>
+              <th>Phosphore assimilable</th>
+              <td>Phosphore disponible</td>
+              <td>Méthode Olsen</td>
+              <td>ppm</td>
+            </tr>
+
+            <tr>
+              <th>Potassium échangeable</th>
+              <td>Potassium disponible</td>
+              <td>Extraction à l’acétate d’ammonium</td>
+              <td>méq / 100 g</td>
+            </tr>
+          </tbody>
+        </table>
+
+      </div>
+
+    </section>
+
+    <!-- LES RÉSULTATS ET LE GRAPHIQUE -->
+
+    <section class="resultats-analyses">
+
+      <p class="petit-titre">Les résultats</p>
+
+      <div class="resultats-contenu">
+
+        <!-- TABLEAU DES RÉSULTATS -->
+
+        <div class="tableau-resultats">
+
+          <table>
+            <thead>
+              <tr>
+                <th>Paramètre</th>
+                <th>Mesuré</th>
+                <th>Cible</th>
+                <th>État</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <th>pH eau</th>
+                <td>5,4</td>
+                <td>6,0 – 6,8</td>
+                <td class="etat-faible">Acide</td>
+              </tr>
+
+              <tr>
+                <th>Matière organique</th>
+                <td>1,8 %</td>
+                <td>3 %</td>
+                <td class="etat-faible">Faible</td>
+              </tr>
+
+              <tr>
+                <th>Azote total</th>
+                <td>0,06 %</td>
+                <td>0,12 %</td>
+                <td class="etat-faible">Faible</td>
+              </tr>
+
+              <tr>
+                <th>Phosphore assimilable</th>
+                <td>18 ppm</td>
+                <td>22 ppm</td>
+                <td class="etat-moyen">Moyen</td>
+              </tr>
+
+              <tr>
+                <th>Potassium échangeable</th>
+                <td>0,31 méq</td>
+                <td>0,28 méq</td>
+                <td class="etat-correct">Correct</td>
+              </tr>
+            </tbody>
+          </table>
+
+        </div>
+      <div class="graphique-resultats">
+
+          <h3>Couverture de la cible (exemple)</h3>
+
+          <div class="ligne-graphique">
+            <span>Azote</span>
+            <div class="barre-fond">
+              <div class="barre barre-azote"></div>
+            </div>
+          </div>
+
+          <div class="ligne-graphique">
+            <span>Mat. org.</span>
+            <div class="barre-fond">
+              <div class="barre barre-humus"></div>
+            </div>
+          </div>
+
+          <div class="ligne-graphique">
+            <span>Phosphore</span>
+            <div class="barre-fond">
+              <div class="barre barre-phosphore"></div>
+            </div>
+          </div>
+
+          <div class="ligne-graphique">
+            <span>Potasse</span>
+            <div class="barre-fond">
+              <div class="barre barre-potassium"></div>
+            </div>
+          </div>
+
+          <div class="echelle-graphique">
+            <span>0 %</span>
+            <span>60 %</span>
+            <span>120 %</span>
+          </div>
+
+        </div>
+
+      </div>
+
+      <p class="note-resultats">
+        Valeurs exemples à remplacer par vos résultats de laboratoire.
+      </p>
+
+    </section>
+
+     <!-- CE QUE DISENT LES CHIFFRES -->
+
+    <section class="interpretation-analyses">
+
+      <p class="petit-titre">Les résultats</p>
+
+      <h2>Ce que disent les chiffres</h2>
+
+      <div class="cartes-analyses">
+
+        <article class="carte-analyse">
+
+          <h3>pH eau</h3>
+
+          <p class="niveau faible">Acide</p>
+
+          <p>
+            5,4 pour 6,0 à 6,8 visés.
+            Un sol acide peut limiter la disponibilité de certains éléments.
+          </p>
+
+          <p class="conseil">Évaluer le besoin de chaulage</p>
+
+        </article>
+
+        <article class="carte-analyse">
+
+          <h3>Humus</h3>
+
+          <p class="niveau faible">Faible</p>
+
+          <p>
+            1,8 % pour 3 % visés. La matière organique
+            participe à la rétention de l’eau et des éléments.
+          </p>
+
+          <p class="conseil">Envisager compost ou fumier</p>
+
+        </article>
+
+        <article class="carte-analyse">
+
+          <h3>Azote total</h3>
+
+          <p class="niveau faible">Faible</p>
+
+          <p>
+            0,06 % pour 0,12 % visés. La réserve
+            d’azote du sol est faible dans cet exemple.
+          </p>
+
+          <p class="conseil">Évaluer les besoins en azote</p>
+
+        </article>
+
+        <article class="carte-analyse">
+
+          <h3>Phosphore</h3>
+
+          <p class="niveau moyen">Moyen</p>
+
+          <p>
+            18 ppm pour 22 ppm visés.
+            Le niveau est proche de la cible de cet exemple.
+          </p>
+
+          <p class="conseil">Vérifier le besoin de phosphore</p>
+
+        </article>
+
+        <article class="carte-analyse">
+
+          <h3>Potassium</h3>
+
+          <p class="niveau correct">Correct</p>
+
+          <p>
+            0,31 méq pour 0,28 méq visés.
+            Le niveau dépasse la cible de cet exemple.
+          </p>
+
+          <p class="conseil">Surveiller le niveau</p>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- RÉSUMÉ ET RECOMMANDATION -->
+
+    <section class="resume-analyses">
+
+      <div>
+        <h2>
+          En résumé : sol acide, pauvre en azote et en humus.
+        </h2>
+
+        <p>
+          Dans cet exemple, les besoins de correction sont à évaluer
+          avant de semer.
+        </p>
+      </div>
+
+      <a href="recommandation.html" class="bouton">
+        Voir la recommandation
+      </a>
+
+    </section>
+
+    <!-- RESSOURCES -->
+
+    <section class="ressources-analyses">
+
+      <p class="petit-titre">Pour aller plus loin</p>
+
+      <h2>Ressources fiables</h2>
+
+      <div class="liste-ressources">
+
+        <article>
+          <h3>
+            <a href="https://www.fao.org/soils-portal/fr/"
+               target="_blank" rel="noopener">
+              FAO · pH du sol →
+            </a>
+          </h3>
+
+          <p>
+            Comprendre l’acidité des sols et ses effets.
+          </p>
+        </article>
+
+        <article>
+          <h3>
+            <a href="https://www.fao.org/soils-portal/fr/"
+               target="_blank" rel="noopener">
+              FAO · Carbone organique (Walkley-Black) →
+            </a>
+          </h3>
+
+          <p>
+            Informations sur le carbone organique des sols.
+          </p>
+        </article>
+
+        <article>
+          <h3>
+            <a href="https://www.fao.org/soils-portal/fr/"
+               target="_blank" rel="noopener">
+              FAO · Azote total (Kjeldahl) →
+            </a>
+          </h3>
+
+          <p>
+            Comprendre le rôle de l’azote dans le sol.
+          </p>
+        </article>
+
+      </div>
+
+    </section>
     <!-- TODO :
       Présentez les analyses physico-chimiques de vos échantillons (pH, azote,
       phosphore, potassium, matière organique…) : méthode, résultats, interprétation.
@@ -37,7 +399,70 @@
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <div class="pied-colonnes">
+
+      <div class="pied-presentation">
+        <h2>CartoDrone</h2>
+        <p>
+          Cartographie par drone, fosse pédologique et analyses du sol :
+          un outil pédagogique pour lire la parcelle.
+        </p>
+      </div>
+
+      <div>
+        <h2>Explorer</h2>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="pages/recommandation.html">Recommandation</a></li>
+          <li><a href="pages/fosse.html">Fosse</a></li>
+          <li><a href="pages/analyses.html">Analyses</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Outils</h2>
+        <ul>
+          <li><a href="pages/recommandation.html">Recommandation</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+          <li><a href="#cartographie">Vidéos</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Newsletter</h2>
+        <form class="newsletter">
+          <label class="texte-cache" for="email-newsletter">
+            Votre adresse e-mail
+          </label>
+          <input
+            type="email"
+            id="email-newsletter"
+            name="email"
+            placeholder="Votre adresse e-mail"
+          >
+          <button type="submit">S'abonner</button>
+        </form>
+
+        <h2>Suivez-nous</h2>
+        <div class="reseaux">
+          <a href="#" aria-label="LinkedIn"><img src="..\images\logo-linkedin.png"
+             alt="Logo LinkedIn"></a>
+          <a href="#" aria-label="WhatsApp"><img src="..\images\whatsapp.png"
+             alt="Logo Whatsapp"></a>
+          <a href="#" aria-label="YouTube"><img src="..\images\youtube.png"
+             alt="Logo youtube"></a>
+          <a href="#" aria-label="Facebook"><img src="..\images\facebook.png"
+             alt="Logo Facebook"></a>
+          <a href="#" aria-label="TikTok"><img src="..\images\tic-tac.png"
+             alt="Logo TikTok"></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="pied-bas">
+      <p>CartoDrone · Brief 3 · Décembre 2026 ·</p>
+      <p>TOURE SITAFA</p>
   </footer>
 </body>
 </html>
